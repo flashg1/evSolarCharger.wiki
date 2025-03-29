@@ -4,7 +4,7 @@ Settings > Automations > select your automation > Trace
 
 Click on the 2 circled locations, and inspect the feedbackLoopPower and newChargeCurrent to see if it makes sense.
 
-image
+![image](https://github.com/user-attachments/assets/5fb3aa80-0220-45c8-915c-e77676441c53)
 
 To download the trace file,
 
