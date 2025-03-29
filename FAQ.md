@@ -5,10 +5,6 @@ Check out this [page](https://github.com/flashg1/evSolarCharger/wiki/Configurati
 ## How to migrate from TeslaSolarCharger to evSolarCharger?
 Please see this [page](https://github.com/flashg1/evSolarCharger/wiki/Installation#how-to-migrate-from-teslasolarcharger-to-evsolarcharger).
 
-## How to set up home location in HA?
-Home location must be defined in HA in order for HA to detect Tesla is at home.
-Settings > System > General > Edit location
-
 ## How to debug the automation if something is not right?
 See [this](https://github.com/flashg1/evSolarCharger/wiki/Debugging#how-to-debug-the-automation-if-something-is-not-right).
 
@@ -18,9 +14,6 @@ See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-a
 
 ## Interesting discussion from PVi1 on 3 phase charger voltage.
 See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
-
-## How to guarantee car has minimum charge current when there is not enough solar electricity?
-Use grid electricity by setting the charger minimum current above zero.  Do not confuse power offset with charger minimum current setting.  Power offset sets the maximum power from secondary power source (grid/battery) that can be used to charge car but is shared among all appliances of which the car charger has the lowest priority.
 
 ## How to change Enphase update frequency?
 See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling-interval).
