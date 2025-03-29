@@ -1,16 +1,16 @@
 
 ## Which inverter brands are you using with TelsaSolarCharger?
-Check out this [page](https://github.com/flashg1/evSolarCharger/wiki/Different-inverter-brands-working-with-evSolarCharger).
+Check out this [page](https://github.com/flashg1/evSolarCharger/wiki/Configuration#different-inverter-brands-working-with-evsolarcharger).
 
 ## How to migrate from TeslaSolarCharger to evSolarCharger?
-Please see this [page](https://github.com/flashg1/evSolarCharger/wiki/How-to-migrate-from-TeslaSolarCharger-to-evSolarCharger).
+Please see this [page](https://github.com/flashg1/evSolarCharger/wiki/Installation#how-to-migrate-from-teslasolarcharger-to-evsolarcharger).
 
 ## How to set up home location in HA?
 Home location must be defined in HA in order for HA to detect Tesla is at home.
 Settings > System > General > Edit location
 
 ## How to debug the automation if something is not right?
-See [this](https://github.com/flashg1/evSolarCharger/wiki/How-to-debug-the-automation-if-something-is-not-right).
+See [this](https://github.com/flashg1/evSolarCharger/wiki/Debugging#how-to-debug-the-automation-if-something-is-not-right).
 
 ## How to workaround limits with number of Tesla API calls?
 See suggestion from this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/22#issuecomment-2475996057).
@@ -29,10 +29,10 @@ See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling
 Set "Wait status update" to 25 seconds if using "Tesla BLE MQTT API".
 
 ## evSolarCharger automation triggers
-See [this](https://github.com/flashg1/evSolarCharger/wiki/evSolarCharger-automation-triggers)
+See [this](https://github.com/flashg1/evSolarCharger/wiki/Design#evsolarcharger-automation-triggers)
 
 ## How to create a button in HA for manually starting the automation?
-See [this](https://github.com/flashg1/evSolarCharger/wiki/How-to-create-a-button-in-HA-for-manually-starting-the-automation).
+See [this](https://github.com/flashg1/evSolarCharger/wiki/User-guide#how-to-create-a-button-in-ha-for-manually-starting-the-automation).
 
 ## [Sites](https://github.com/flashg1/evSolarCharger/wiki/Sites-of-interest) of interest.
 
