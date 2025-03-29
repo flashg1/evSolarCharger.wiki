@@ -20,3 +20,7 @@ If it helps, here is a [link](https://github.com/flashg1/evSolarCharger/wiki/Use
 ## How to guarantee car has minimum charge current when there is not enough solar electricity?
 Use grid electricity by setting the charger minimum current above zero.  Do not confuse power offset with charger minimum current setting.  Power offset sets the maximum power from secondary power source (grid/battery) that can be used to charge car but is shared among all appliances of which the car charger has the lowest priority.
 
+
+## Programmable sensor inputs
+"Charger minimum current" and "Power offset" can be number helpers or template sensors that can be used to control charger power consumption, eg. time of use, free charging period, etc.
+
