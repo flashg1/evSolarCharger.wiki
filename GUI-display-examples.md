@@ -1,0 +1,59 @@
+## Dashboard Tesla style power card
+
+https://github.com/reptilex/tesla-style-solar-power-card
+
+```
+type: custom:tesla-style-solar-power-card
+name: Power Usage
+show_w_not_kw: 1
+
+# 3 flows between bubbles
+grid_to_house_entity: sensor.grid_power_import
+generation_to_grid_entity: sensor.grid_power_export
+generation_to_house_entity: sensor.solar_power_consumption
+
+# optional appliances with consumption and extra values
+appliance1_consumption_entity: sensor.charger_power
+appliance1_extra_entity: sensor.battery
+
+# optional 3 main bubble icons for clickable entities
+grid_entity: sensor.main_power_net
+house_entity: sensor.envoy_[YourEnvoyId]_current_power_consumption
+# Watch this for car charge limit change
+house_extra_entity: number.charge_limit
+generation_entity: sensor.solar_power_production
+
+```
+
+## Dashboard EV solar charger control
+
+```
+type: entities
+entities:
+  - entity: automation.[YourEvName]_solar_charger_automation
+  - type: attribute
+    entity: automation.[YourEvName]_solar_charger_automation
+    attribute: current
+    name: Running instance count
+  - type: attribute
+    entity: automation.[YourEvName]_solar_charger_automation
+    attribute: last_triggered
+    name: Last triggered
+  - entity: input_boolean.[YourEvName]_set_daily_car_charge_limit
+  - entity: input_boolean.[YourEvName]_publish_car_charge_limit
+  - entity: input_boolean.[YourEvName]_secondary_power_source
+  - entity: input_number.[YourEvName]_charger_minimum_current
+  - entity: input_number.[YourEvName]_power_offset
+  - entity: input_boolean.[YourEvName]_stop_charging
+  - entity: button.wake_up
+  - entity: button.force_data_update
+  - entity: device_tracker.location_tracker
+  - entity: binary_sensor.charger
+  - entity: binary_sensor.charging
+  - entity: number.charging_amps
+  - entity: sensor.range
+  - entity: sensor.battery
+  - entity: number.charge_limit
+  - entity: sensor.time_charge_complete
+  - entity: lock.charge_port_latch
+```
