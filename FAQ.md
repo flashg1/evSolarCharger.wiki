@@ -1,6 +1,6 @@
 
 ## Which inverter brands are you using with TelsaSolarCharger?
-Check out this [page](https://github.com/flashg1/evSolarCharger/wiki/Different-inverter-brands-working-with-TelsaSolarCharger).
+Check out this [page](https://github.com/flashg1/evSolarCharger/wiki/Different-inverter-brands-working-with-evSolarCharger).
 
 ## How to migrate from TeslaSolarCharger to evSolarCharger?
 Please see this [page](https://github.com/flashg1/evSolarCharger/wiki/How-to-migrate-from-TeslaSolarCharger-to-evSolarCharger).
