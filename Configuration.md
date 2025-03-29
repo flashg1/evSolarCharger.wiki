@@ -1,12 +1,3 @@
-
-## Daily car charge limit settings
-
-- If set daily car charge limit is toggled off, charge limit will be set according to the Tesla app.
-- If set daily car charge limit is toggled on and charge car based on weather is disabled, charge limit will be set according to the limit configured for the day.
-- If set daily car charge limit is toggled on and charge car based on weather is enabled, charge limit will be adjusted to the highest limit set within the rainy forecast period taking into account the car charge limit on bad weather setting.
-- If charge car based on weather is enabled, daily car charge limit and weather provider settings must be configured.
-
-
 ## Different inverter brands working with evSolarCharger
 
 Please let me know your inverter brand, model, the "Grid Power Net" sensor formula together with any special HA instructions so that I can update the FAQ to help others.
@@ -41,6 +32,19 @@ I have a digital power meter and I can view the export/import via my P1 meter.  
 
 ### SolarEdge Genesis Inverter
 I'm using a Solar Inverter SolarEdge Genesis Inverter 10kW 1 Phase (SE10000H-AUL00BEU4) inverter, with this HACS addon in Home Assistant to talk to it locally via ModBus - https://github.com/WillCodeForCats/solaredge-modbus-multi seems to work pretty well.
+
+
+## How to set up home location in HA?
+Home location must be defined in HA in order for HA to detect Tesla is at home.
+Settings > System > General > Edit location
+
+
+## Daily car charge limit settings
+
+- If set daily car charge limit is toggled off, charge limit will be set according to the Tesla app.
+- If set daily car charge limit is toggled on and charge car based on weather is disabled, charge limit will be set according to the limit configured for the day.
+- If set daily car charge limit is toggled on and charge car based on weather is enabled, charge limit will be adjusted to the highest limit set within the rainy forecast period taking into account the car charge limit on bad weather setting.
+- If charge car based on weather is enabled, daily car charge limit and weather provider settings must be configured.
 
 
 ## Charge mutiple EVs at the same time based on power allocation weighting for each car
