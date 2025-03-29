@@ -15,3 +15,8 @@ https://github.com/flashg1/evSolarCharger/wiki/User-guide#dashboard-ev-solar-cha
 This automation should be controlled on the HA side only.  The Tesla side of things can have its own config, eg. schedule charging, etc, and may have different objectives. It is best to keep the 2 sides separate.
 
 If it helps, here is a [link](https://github.com/flashg1/evSolarCharger/wiki/User-guide#how-to-create-a-button-in-ha-for-manually-starting-the-automation) on how to set up a button on HA to manually start the automation if required.
+
+
+## How to guarantee car has minimum charge current when there is not enough solar electricity?
+Use grid electricity by setting the charger minimum current above zero.  Do not confuse power offset with charger minimum current setting.  Power offset sets the maximum power from secondary power source (grid/battery) that can be used to charge car but is shared among all appliances of which the car charger has the lowest priority.
+
