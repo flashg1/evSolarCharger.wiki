@@ -11,4 +11,4 @@ https://github.com/flashg1/evSolarCharger?tab=readme-ov-file#dashboard-ev-solar-
 
 This automation should be controlled on the HA side only.  The Tesla side of things can have its own config, eg. schedule charging, etc, and may have different objectives. It is best to keep the 2 sides separate.
 
-If it helps, here is a [link](https://github.com/flashg1/evSolarCharger/wiki/How-to-create-a-button-in-HA-to-start-the-automation) on how to set up a button on HA to manually start the automation if required.
+If it helps, here is a [link](https://github.com/flashg1/evSolarCharger/wiki/How-to-create-a-button-in-HA-for-manually-starting-the-automation) on how to set up a button on HA to manually start the automation if required.
