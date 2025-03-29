@@ -7,7 +7,7 @@ This will then switch on the charger once to begin the charging process. On suns
 
 To determine if the automation is running or not, you might want to add the following to your dashboard,
 
-https://github.com/flashg1/evSolarCharger?tab=readme-ov-file#dashboard-ev-solar-charger-control
+https://github.com/flashg1/evSolarCharger/wiki/GUI-display-examples#dashboard-ev-solar-charger-control
 
 This automation should be controlled on the HA side only.  The Tesla side of things can have its own config, eg. schedule charging, etc, and may have different objectives. It is best to keep the 2 sides separate.
 
