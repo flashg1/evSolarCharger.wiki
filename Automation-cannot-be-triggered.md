@@ -5,3 +5,4 @@ Work-arounds:
 - Run the automation manually by selecting the automation and then select "Run Actions".
 - Turn polling off, then on.
 - Press the "Force data update" button before and after plugging in the charger.
+- Create a [button](https://github.com/flashg1/evSolarCharger/wiki/How-to-create-a-button-in-HA-for-manually-starting-the-automation) to manually start the automation.
