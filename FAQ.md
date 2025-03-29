@@ -20,7 +20,7 @@ See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-a
 See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
 
 ## How to guarantee car has minimum charge current when there is not enough solar electricity?
-Use grid electricity by setting the charger minimum current above zero.  Do not confuse power offset with charger minimum current setting.  Power offset sets the maximum secondary power that can be used to charge car but is shared among all appliances of which the car charger has the lowest priority.
+Use grid electricity by setting the charger minimum current above zero.  Do not confuse power offset with charger minimum current setting.  Power offset sets the maximum power from secondary power source (grid/battery) that can be used to charge car but is shared among all appliances of which the car charger has the lowest priority.
 
 ## How to change Enphase update frequency?
 See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling-interval).
