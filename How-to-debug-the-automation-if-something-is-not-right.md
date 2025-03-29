@@ -8,4 +8,4 @@ Click on the 2 circled locations, and inspect the feedbackLoopPower and newCharg
 
 To download the trace file,
 
-Settings > Automations > select your automation > Trace > Download trace
+Settings > Automations > select your automation > Trace > Click on the 3 dots on top right corner > Download trace
