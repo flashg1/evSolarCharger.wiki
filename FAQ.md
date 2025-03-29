@@ -31,7 +31,7 @@ Set "Wait status update" to 25 seconds if using "Tesla BLE MQTT API".
 ## evSolarCharger automation triggers
 See [this](https://github.com/flashg1/evSolarCharger/wiki/evSolarCharger-automation-triggers)
 
-## How to create a button in HA to start the automation?
+## How to create a button in HA for manually starting the automation?
 See [this](https://github.com/flashg1/evSolarCharger/wiki/How-to-create-a-button-in-HA-to-start-the-automation).
 
 ## [Sites](https://github.com/flashg1/evSolarCharger/wiki/Sites-of-interest) of interest.
