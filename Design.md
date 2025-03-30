@@ -22,5 +22,5 @@ Use grid electricity by setting the charger minimum current above zero.  Do not 
 
 
 ## Programmable sensor inputs
-"Charger minimum current" and "Power offset" can be number helpers or template sensors that can be used to control charger power consumption, eg. time of use, free charging period, etc.
+"Charger minimum current" and "Power offset" can be number helpers or template sensors that can be used to control charger power consumption according to time-of-use tariff, free charging period, etc.
 
