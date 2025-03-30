@@ -25,6 +25,6 @@ Use grid electricity by setting the charger minimum current above zero.  Do not 
 "Charger minimum current" and "Power offset" can be number helpers or template sensors that can be used to control charger power consumption according to time-of-use tariff, free charging period, etc.
 
 
-## "Plug" in your own custom API return codes!
+## Plug in your own custom API return codes!
 If you select "User custom API", you can program your own API return codes for the connect trigger states, connected states and charging states supported by your EV specific API.
 
