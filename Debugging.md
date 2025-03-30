@@ -1,5 +1,5 @@
 
-## How to debug the automation if something is not right
+## How to debug the automation if something is not right?
 
 For example, to check if new charge current is set according to available solar power for charging car,
 
