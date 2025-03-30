@@ -26,5 +26,5 @@ Use grid electricity by setting the charger minimum current above zero.  Do not 
 
 
 ## "Plug" in your own custom API return codes!
-If you select "User custom API", you can program your own API return codes for the trigger states, connected states and charging states supported by your EV specific API.
+If you select "User custom API", you can program your own API return codes for the connect trigger states, connected states and charging states supported by your EV specific API.
 
