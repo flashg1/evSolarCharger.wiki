@@ -19,7 +19,7 @@ See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
 See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling-interval).
 
 ## How to change Tesla Fleet API update frequency?
-See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).
+See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).  Also see [reference](https://github.com/alandtse/tesla/wiki/Polling-policy).
 
 ## evSolarCharger exits with charger not ready when using "Tesla BLE MQTT API".
 Set "Wait status update" to 25 seconds if using "Tesla BLE MQTT API".
