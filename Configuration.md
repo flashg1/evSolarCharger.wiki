@@ -1,11 +1,9 @@
-## Different inverter brands working with evSolarCharger
+## Different inverter brands and charger API working with evSolarCharger
 
-Please let me know your inverter brand, model, the "Grid Power Net" sensor formula together with any special HA instructions so that I can update the FAQ to help others.
-
-Please see this thread for more [info](https://github.com/flashg1/TeslaSolarCharger/issues/24).
+To help the community, please let people know your [inverter brand](https://github.com/flashg1/evSolarCharger/discussions/10) and [charger API](https://github.com/flashg1/evSolarCharger/discussions/8) you got working with evSolarCharger.
 
 ### Definition for "Main Power Net"
-Charge from excess solar adjusting Tesla car charging current according to feedback loop value "Main Power Net".  The "Main Power Net" sensor expresses negative power in Watts when exporting to grid, and positive power when consuming from grid.
+Charge from excess solar adjusting car charging current according to feedback loop value "Main Power Net".  The "Main Power Net" sensor expresses negative value in Watts for available power for charging car, or positive value for consumed power.
 
 ### Enphase Envoy-S Metered
 Place your "Main Power Net" sensor in the template section of /config/configuration.yaml file.
