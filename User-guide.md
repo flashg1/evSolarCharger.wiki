@@ -75,7 +75,7 @@ Work-arounds:
 - Create a button to manually start the automation.  See below.
 
 
-## How to create a button in HA for manually starting the automation
+## How to create a button in HA for manually starting the automation?
 
 Create the button, eg.
 ```
