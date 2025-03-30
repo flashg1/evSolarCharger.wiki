@@ -1,6 +1,6 @@
 
 ## Which inverter brands are you using with evSolarCharger?
-Check out this [page](https://github.com/flashg1/evSolarCharger/wiki/Configuration#different-inverter-brands-working-with-evsolarcharger).
+Let people know your which [inverter brand](https://github.com/flashg1/evSolarCharger/wiki/Configuration#different-inverter-brands-working-with-evsolarcharger) and [charger API](https://github.com/flashg1/evSolarCharger/discussions/8) you got working with evSolarCharger.
 
 ## Interesting discussion from PVi1 on 3 phase charger voltage.
 See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
