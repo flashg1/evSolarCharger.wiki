@@ -1,4 +1,4 @@
-## How to migrate from TeslaSolarCharger to evSolarCharger
+## How to migrate from TeslaSolarCharger to evSolarCharger?
 
 Support for [TeslaSolarCharger](https://github.com/flashg1/TeslaSolarCharger) is ending.  The same functionality and more is in a new project [evSolarCharger](https://github.com/flashg1/evSolarCharger).  New functionality will only be added to evSolarCharger in the future.
 
