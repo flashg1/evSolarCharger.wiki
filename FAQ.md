@@ -17,3 +17,6 @@ See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling
 
 ## evSolarCharger exits with charger not ready when using "Tesla BLE MQTT API"
 Set "Wait status update" to 25 seconds if using "Tesla BLE MQTT API".
+
+## How to adjust current if using OCPP?
+Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
