@@ -74,6 +74,8 @@ Work-arounds:
 - Press the "Force data update" button before and after plugging in the charger.
 - Create a button to manually start the automation.  See below.
 
+Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
+
 
 ## How to create a button in HA for manually starting the automation?
 
