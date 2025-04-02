@@ -62,6 +62,22 @@ entities:
   - entity: lock.charge_port_latch
 ```
 
+### Dashboard EV charge limit control
+```
+type: entities
+entities:
+  - entity: input_boolean.tesla23m3_set_daily_car_charge_limit
+  - entity: input_boolean.tesla23m3_adjust_charge_based_on_weather
+  - entity: input_number.tesla23m3_monday
+  - entity: input_number.tesla23m3_tuesday
+  - entity: input_number.tesla23m3_wednesday
+  - entity: input_number.tesla23m3_thursday
+  - entity: input_number.tesla23m3_friday
+  - entity: input_number.tesla23m3_saturday
+  - entity: input_number.tesla23m3_sunday
+title: Tesla23m3 charge limit
+```
+
 
 ## Automation cannot be triggered
 
