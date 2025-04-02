@@ -61,7 +61,7 @@ entities:
   - entity: lock.charge_port_latch
 ```
 
-### Dashboard EV charge limit control
+### Dashboard EV charge limit 7 days schedule
 ```
 type: entities
 entities:
