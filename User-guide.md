@@ -74,7 +74,7 @@ entities:
   - entity: input_number.[YourEvName]_friday
   - entity: input_number.[YourEvName]_saturday
   - entity: input_number.[YourEvName]_sunday
-title: Tesla23m3 charge limit
+title: [YourEvName] charge limit
 ```
 
 
