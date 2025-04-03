@@ -95,11 +95,11 @@ Entities:
 Note: Use scene editor to modify defaults.
 
 #### Automation to restore charge limit defaults
-Create helper button:
+Create the button, eg
 ```
 input_button.[YourEvName]_charge_limit_restore_defaults
 ```
-Assign button to automation:
+Create automation for the button, eg.
 ```
 alias: [YourEvName] charge limit restore defaults
 description: Restore [YourEvName] charge limit defaults on button press.
