@@ -81,7 +81,10 @@ show_header_toggle: false
 ```
 
 #### Automation to save charge limit defaults
-Create helper button and assign, eg. input_button.[YourEvName]_charge_limit_save_defaults
+Create helper button and assign to automation, eg.
+```
+input_button.[YourEvName]_charge_limit_save_defaults
+```
 
 ```
 alias: [YourEvName] charge limit save defaults
@@ -107,7 +110,10 @@ mode: single
 ```
 
 #### Automation to restore charge limit defaults
-Create helper button and assign, eg. input_button.[YourEvName]_charge_limit_restore_defaults
+Create helper button and assign to automation, eg.
+```
+input_button.[YourEvName]_charge_limit_restore_defaults
+```
 
 ```
 alias: [YourEvName] charge limit restore defaults
