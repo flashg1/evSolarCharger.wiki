@@ -80,7 +80,7 @@ title: [YourEvName] charge limit
 show_header_toggle: false
 ```
 
-### Automation to save charge limit defaults
+#### Automation to save charge limit defaults
 ```
 alias: [YourEvName] charge limit save defaults
 description: Save [YourEvName] charge limit defaults on button press.
@@ -104,7 +104,7 @@ actions:
 mode: single
 ```
 
-### Automation to restore charge limit defaults
+#### Automation to restore charge limit defaults
 ```
 alias: [YourEvName] charge limit restore defaults
 description: Restore [YourEvName] charge limit defaults on button press.
