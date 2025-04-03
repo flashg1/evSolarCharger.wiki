@@ -67,6 +67,7 @@ type: entities
 entities:
   - entity: input_boolean.[YourEvName]_set_daily_car_charge_limit
   - entity: input_boolean.[YourEvName]_adjust_charge_based_on_weather
+  - entity: input_button.[YourEvName]_charge_limit_restore_defaults
   - entity: input_number.[YourEvName]_monday
   - entity: input_number.[YourEvName]_tuesday
   - entity: input_number.[YourEvName]_wednesday
@@ -74,7 +75,50 @@ entities:
   - entity: input_number.[YourEvName]_friday
   - entity: input_number.[YourEvName]_saturday
   - entity: input_number.[YourEvName]_sunday
+  - entity: input_button.[YourEvName]_charge_limit_save_defaults
 title: [YourEvName] charge limit
+show_header_toggle: false
+```
+
+### Automation to save charge limit defaults
+```
+alias: [YourEvName] charge limit save defaults
+description: Save [YourEvName] charge limit defaults on button press.
+triggers:
+  - trigger: state
+    entity_id:
+      - input_button.[YourEvName]_charge_limit_save_defaults
+conditions: []
+actions:
+  - action: scene.create
+    data:
+      scene_id: tesla23m2_charge_limit_defaults
+      snapshot_entities:
+        - input_number.[YourEvName]_monday
+        - input_number.[YourEvName]_tuesday
+        - input_number.[YourEvName]_wednesday
+        - input_number.[YourEvName]_thursday
+        - input_number.[YourEvName]_friday
+        - input_number.[YourEvName]_saturday
+        - input_number.[YourEvName]_sunday
+mode: single
+```
+
+### Automation to restore charge limit defaults
+```
+alias: [YourEvName] charge limit restore defaults
+description: Restore [YourEvName] charge limit defaults on button press.
+triggers:
+  - trigger: state
+    entity_id:
+      - input_button.[YourEvName]_charge_limit_restore_defaults
+conditions: []
+actions:
+  - action: scene.turn_on
+    target:
+      entity_id: scene.tesla23m2_charge_limit_defaults
+    data: {}
+mode: single
 ```
 
 
