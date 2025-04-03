@@ -92,6 +92,7 @@ Entities:
  input_number.[YourEvName]_saturday
  input_number.[YourEvName]_sunday
 ```
+Note: Use scene editor to modify defaults.
 
 #### Automation to restore charge limit defaults
 Create helper button:
