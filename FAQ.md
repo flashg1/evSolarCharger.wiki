@@ -22,4 +22,4 @@ Set "Wait status update" to 25 seconds if using "Tesla BLE MQTT API".
 Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
 
 ## What are valid values for Tesla car charge limit?
-Between 50% and 100%.
+Between 50% and 100% inclusive.
