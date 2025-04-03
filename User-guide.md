@@ -92,7 +92,7 @@ conditions: []
 actions:
   - action: scene.create
     data:
-      scene_id: tesla23m2_charge_limit_defaults
+      scene_id: [YourEvName]_charge_limit_defaults
       snapshot_entities:
         - input_number.[YourEvName]_monday
         - input_number.[YourEvName]_tuesday
@@ -116,7 +116,7 @@ conditions: []
 actions:
   - action: scene.turn_on
     target:
-      entity_id: scene.tesla23m2_charge_limit_defaults
+      entity_id: scene.[YourEvName]_charge_limit_defaults
     data: {}
 mode: single
 ```
