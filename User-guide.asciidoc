@@ -75,38 +75,22 @@ entities:
   - entity: input_number.[YourEvName]_friday
   - entity: input_number.[YourEvName]_saturday
   - entity: input_number.[YourEvName]_sunday
-  - entity: input_button.[YourEvName]_charge_limit_save_defaults
 title: [YourEvName] charge limit
 show_header_toggle: false
 ```
 
-#### Automation to save charge limit defaults
-Create helper button:
+#### Create permanent scene to set charge limit defaults
+Settings > Automations and scenes > Scenes > Create scene, eg.
 ```
-input_button.[YourEvName]_charge_limit_save_defaults
-```
-Assign button to automation:
-```
-alias: [YourEvName] charge limit save defaults
-description: Save [YourEvName] charge limit defaults on button press.
-triggers:
-  - trigger: state
-    entity_id:
-      - input_button.[YourEvName]_charge_limit_save_defaults
-conditions: []
-actions:
-  - action: scene.create
-    data:
-      scene_id: [YourEvName]_charge_limit_defaults
-      snapshot_entities:
-        - input_number.[YourEvName]_monday
-        - input_number.[YourEvName]_tuesday
-        - input_number.[YourEvName]_wednesday
-        - input_number.[YourEvName]_thursday
-        - input_number.[YourEvName]_friday
-        - input_number.[YourEvName]_saturday
-        - input_number.[YourEvName]_sunday
-mode: single
+Name: [YourEvName]_charge_limit_defaults
+Entities:
+ input_number.[YourEvName]_monday
+ input_number.[YourEvName]_tuesday
+ input_number.[YourEvName]_wednesday
+ input_number.[YourEvName]_thursday
+ input_number.[YourEvName]_friday
+ input_number.[YourEvName]_saturday
+ input_number.[YourEvName]_sunday
 ```
 
 #### Automation to restore charge limit defaults
