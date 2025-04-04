@@ -17,7 +17,7 @@ Number or template sensor: MyEV charger minimum current
 
 The following are existing helpers for TeslaSolarCharger,
 ```
-Toggle: MyEV set daily car charge limit
+Toggle: MyEV set daily charge limit
 Toggle: MyEV secondary power source
 Number or template sensor: MyEV power offset
 Toggle: MyEV stop charging
