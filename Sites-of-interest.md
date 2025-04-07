@@ -10,9 +10,6 @@
 
 * wimaha's [TeslaBleHttpProxy](https://github.com/wimaha/TeslaBleHttpProxy)
 
-* [tesla-local-control/tesla_ble_mqtt_docker](https://github.com/tesla-local-control/tesla_ble_mqtt_docker)
-installation [note](https://shankarkumarasamy.blog/2024/01/28/tesla-developer-api-guide-ble-key-pair-auth-and-vehicle-commands-part-3/)
-
 * Charge HQ [app](https://chargehq.net/)
 
 * InventoCasa's Home Assistant [PV Excess Control](https://github.com/InventoCasa/ha-advanced-blueprints)
