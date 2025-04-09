@@ -119,7 +119,7 @@ mode: single
 
 ## Automation cannot be triggered
 
-The Tesla triggers and conditions are slow to update unless car is polled often. Polling too often can drain the car battery. So might have to wait up to 15 minute for the conditions to refresh and the triggers to work. Please see below for possible work-arounds.
+The Tesla triggers and conditions are slow to update unless car is polled often. Polling too often can drain the car battery. So might have to wait up to 15 minutes for the conditions to refresh and the triggers to work. Please see below for possible work-arounds.
 
 Work-arounds:
 
