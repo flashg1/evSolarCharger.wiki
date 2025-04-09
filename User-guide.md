@@ -125,7 +125,7 @@ Work-arounds:
 
 - Run the automation manually by selecting the automation and then select "Run Actions".
 - Turn polling off, then on.
-- Press the "Force data update" button before and after plugging in the charger.
+- Press the "Wake up" button and wait 30 seconds before plugging in the charger, then plug in the charger and press the "Force data update" button.
 - Create a button to manually start the automation.  See below.
 
 Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
