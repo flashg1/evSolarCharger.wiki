@@ -48,7 +48,7 @@ entities:
     entity: automation.[YourEvName]_solar_charger_automation
     attribute: last_triggered
     name: Last triggered
-  - entity: input_button.tesla23m3_start_solar_charger
+  - entity: input_button.[YourEvName]_start_solar_charger
   - entity: binary_sensor.charger
   - entity: input_boolean.[YourEvName]_secondary_power_source
   - entity: input_number.[YourEvName]_charger_minimum_current
