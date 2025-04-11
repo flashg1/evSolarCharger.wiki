@@ -26,4 +26,6 @@ Toggle: MyEV stop charging
 
 3. Select "Tesla Custom API" in the Blueprint and enter the Tesla car name (no need to enter individual entities).
 
-4. Turn off the old TeslaSolarCharger Blueprint.
+4. Save the Blueprint.
+
+5. Turn off the old TeslaSolarCharger Blueprint.
