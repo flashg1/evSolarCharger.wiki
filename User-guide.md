@@ -103,7 +103,7 @@ Entities:
 ```
 Note: Use scene editor to modify defaults.
 
-#### Automation to restore charge limit defaults
+#### Button to restore charge limit defaults
 Create the button, eg
 ```
 input_button.[YourEvName]_charge_limit_restore_defaults
