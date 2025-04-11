@@ -40,7 +40,6 @@ The running instance count shows whether the automation is running or not.
 ```
 type: entities
 entities:
-  - entity: automation.[YourEvName]_solar_charger_automation
   - type: attribute
     entity: automation.[YourEvName]_solar_charger_automation
     attribute: current
@@ -49,6 +48,8 @@ entities:
     entity: automation.[YourEvName]_solar_charger_automation
     attribute: last_triggered
     name: Last triggered
+  - entity: input_button.tesla23m3_start_solar_charger
+  - entity: binary_sensor.charger
   - entity: input_boolean.[YourEvName]_secondary_power_source
   - entity: input_number.[YourEvName]_charger_minimum_current
   - entity: input_number.[YourEvName]_power_offset
@@ -56,7 +57,6 @@ entities:
   - entity: button.wake_up
   - entity: button.force_data_update
   - entity: device_tracker.location_tracker
-  - entity: binary_sensor.charger
   - entity: binary_sensor.charging
   - entity: number.charging_amps
   - entity: sensor.range
@@ -64,6 +64,8 @@ entities:
   - entity: number.charge_limit
   - entity: sensor.time_charge_complete
   - entity: lock.charge_port_latch
+title: Tesla solar charger
+show_header_toggle: true
 ```
 
 ### Dashboard EV charge limit 7 days schedule
