@@ -14,6 +14,7 @@ Settings > Devices & Services > Helpers > Create Helper >
 
 Number or template sensor: MyEV charger minimum current
 Number: MyEV charge limit Monday .. Sunday
+Toggle: MyEV adjust charge limit based on weather
 ```
 
 The following are existing helpers for TeslaSolarCharger,
