@@ -6,7 +6,7 @@ https://github.com/reptilex/tesla-style-solar-power-card
 
 ```
 type: custom:tesla-style-solar-power-card
-name: Power Usage
+name: Power usage
 show_w_not_kw: 1
 
 # 3 flows between bubbles
@@ -14,18 +14,24 @@ grid_to_house_entity: sensor.grid_power_import
 generation_to_grid_entity: sensor.grid_power_export
 generation_to_house_entity: sensor.solar_power_consumption
 
-# optional appliances with consumption and extra values
-appliance1_consumption_entity: sensor.charger_power
+# Optional appliance 1: EV
+appliance1_consumption_entity: sensor.tesla23m3_home_charger_power
 appliance1_extra_entity: sensor.battery
 
-# optional 3 main bubble icons for clickable entities
+# Optional appliance 2: hot water
+appliance2_consumption_entity: sensor.hotwater_bottom_element_power
+appliance2_extra_entity: sensor.hotwater_top_element_power
+
+# Optional 3 main bubble icons for clickable entities
 grid_entity: sensor.main_power_net
+grid_extra_entity: sensor.grid_power_net_1_minute_moving_average
 house_entity: sensor.envoy_[YourEnvoyId]_current_power_consumption
 # Watch this for car charge limit change
 house_extra_entity: number.charge_limit
 generation_entity: sensor.solar_power_production
-
+generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 ```
+![Screenshot_20250411-090827](https://github.com/user-attachments/assets/d1d7da7f-18ef-44a5-818d-d99672d6d5ad)
 
 ### Dashboard EV solar charger control
 
@@ -78,6 +84,7 @@ entities:
 title: [YourEvName] charge limit
 show_header_toggle: false
 ```
+![Screenshot_20250411-093521](https://github.com/user-attachments/assets/b80e14ef-87fa-435c-9807-1d38b777a5a6)
 
 #### Create permanent scene to set charge limit defaults
 Settings > Automations and scenes > Scenes > Create scene, eg.
