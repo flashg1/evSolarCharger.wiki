@@ -2,35 +2,6 @@
 
 To help the community, please let people know your [inverter brand](https://github.com/flashg1/evSolarCharger/discussions/10) and [charger API](https://github.com/flashg1/evSolarCharger/discussions/8) you got working with evSolarCharger.
 
-### Definition for "Main Power Net"
-Charge from excess solar adjusting car charging current according to feedback loop value "Main Power Net".  The "Main Power Net" sensor expresses negative value in Watts for available power for charging car, or positive value for consumed power.
-
-### Enphase Envoy-S Metered
-Place your "Main Power Net" sensor in the template section of /config/configuration.yaml file.
-```
-    # Enphase Envoy-S Metered configured to update HA every 30 seconds.
-    - sensor:
-        name: Main Power Net
-        state_class: measurement
-        icon: mdi:transmission-tower
-        unit_of_measurement: W
-        device_class: power
-        state: >
-            {{ states('sensor.envoy_[YourEnvoyId]_current_power_consumption')|int - states('sensor.envoy_[YourEnvoyId]_current_power_production')|int }}
-```
-
-### sensor.deye_inverter_sun12k_total_grid_power_2
-I have a sensor from my inverter with the correct negative and positive values in W.
-
-
-### grid sensor
-I have a digital power meter and I can view the export/import via my P1 meter.  The sensor value is seen as string instead of int.
-
-### Simelezer +
-
-### SolarEdge Genesis Inverter
-I'm using a Solar Inverter SolarEdge Genesis Inverter 10kW 1 Phase (SE10000H-AUL00BEU4) inverter, with this HACS addon in Home Assistant to talk to it locally via ModBus - https://github.com/WillCodeForCats/solaredge-modbus-multi seems to work pretty well.
-
 
 ## How to set up home location in HA?
 Home location must be defined in HA in order for HA to detect Tesla is at home.
