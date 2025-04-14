@@ -16,6 +16,11 @@ Settings > System > General > Edit location
 - If charge car based on weather is enabled, daily car charge limit and weather provider settings must be configured.
 
 
+## Polling required for Tesla Fleet API ?
+I am not using Tesla Fleet API, so I am not sure what configuration is required for Tesla Fleet API to work with evSolarCharger.  I suspect charging status might not be up-to-date during the charging process.  If so, create a helper button and assign to "EV button force update Home Assistant" when configuring the Blueprint.
+
+
+
 ## Charge mutiple EVs at the same time based on power allocation weighting for each car
 
 Note: This is theoretical only since I don't have 2 EVs to test this, but happy for any feedback.  To ensure power is allocated according to weighting, the "Main power net" update cycle should be the same as the script looping cycle, ie. 1 minute.
