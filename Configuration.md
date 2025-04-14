@@ -35,11 +35,9 @@ triggers:
 conditions: []
 actions:
   - action: homeassistant.update_entity
-    metadata: {}
     data:
-      skip_condition: true
-    target:
-      entity_id: sensor.[YourEvName]_charging
+      entity_id:
+        - sensor.[YourEvName]_charging
 mode: single
 ```
 
