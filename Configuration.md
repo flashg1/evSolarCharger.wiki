@@ -16,7 +16,7 @@ Settings > System > General > Edit location
 - If charge car based on weather is enabled, daily car charge limit and weather provider settings must be configured.
 
 
-## Polling required for Tesla Fleet API ?
+## Tesla Fleet API charging status not up-to-date
 I am not using Tesla Fleet API, so I am not sure what configuration is required for Tesla Fleet API to work with evSolarCharger.  I suspect charging status might not be up-to-date during the charging process.  If so, I suggest to create a helper button and assign to "EV button force update Home Assistant" when configuring the Blueprint.  Happy for any user feedback for improvement.
 
 Create the button, eg.
