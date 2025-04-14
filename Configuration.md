@@ -19,6 +19,29 @@ Settings > System > General > Edit location
 ## Polling required for Tesla Fleet API ?
 I am not using Tesla Fleet API, so I am not sure what configuration is required for Tesla Fleet API to work with evSolarCharger.  I suspect charging status might not be up-to-date during the charging process.  If so, create a helper button and assign to "EV button force update Home Assistant" when configuring the Blueprint.
 
+Create the button, eg.
+```
+  - entity: input_button.[YourEvName]_tesla_fleet_api_update_ha
+```
+
+Create automation for the button, eg.
+```
+alias: [YourEvName] Tesla Fleet API update HA
+description: Tesla Fleet API update HA on button press.
+triggers:
+  - trigger: state
+    entity_id:
+      - input_button.[YourEvName]_tesla_fleet_api_update_ha
+conditions: []
+actions:
+  - action: homeassistant.update_entity
+    metadata: {}
+    data:
+      skip_condition: true
+    target:
+      entity_id: sensor.[YourEvName]_charging
+mode: single
+```
 
 
 ## Charge mutiple EVs at the same time based on power allocation weighting for each car
