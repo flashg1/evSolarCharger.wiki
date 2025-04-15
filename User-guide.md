@@ -85,7 +85,7 @@ entities:
 title: [YourEvName] charge limit
 show_header_toggle: false
 ```
-![Screenshot_20250411-093521](https://github.com/user-attachments/assets/b80e14ef-87fa-435c-9807-1d38b777a5a6)
+![image](https://github.com/user-attachments/assets/0d0349e4-6ceb-4e6d-ad21-4b52277950cf)
 
 #### Create permanent scene to set charge limit defaults
 Settings > Automations and scenes > Scenes > Create scene, eg.
