@@ -17,7 +17,7 @@ Assuming your system has following entities, eg.
 ```
 Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
 Name: Charger effective voltage
-State template: {{ states('sensor.line_voltage')|int * states('sensor.number_of_active_lines')|int }}
+State template: {{ states('sensor.line_voltage')|float * states('sensor.number_of_active_lines')|int }}
 Unit of measurement: V
 Device class: Voltage
 State class: Measurement
