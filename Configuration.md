@@ -8,8 +8,8 @@ Home location must be defined in HA in order for HA to detect Tesla is at home.
 Settings > System > General > Edit location
 
 
-## Example to create charger effective voltage sensor for 3-phase system
-Assuming your system has following entities,
+## Create charger effective voltage sensor for 3-phase system
+Assuming your system has following entities, eg.
 
 - sensor.line_voltage
 - sensor.number_of_active_lines
