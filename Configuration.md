@@ -19,7 +19,7 @@ Settings > Devices & services > Helpers > Create helper > Template > Template a 
 Name: Charger effective voltage
 State template: {{ states('sensor.line_voltage')|int * states('sensor.number_of_active_lines')|int }}
 Unit of measurement: V
-Device class: Power
+Device class: Voltage
 State class: Measurement
 ```
 
