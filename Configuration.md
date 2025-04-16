@@ -8,6 +8,22 @@ Home location must be defined in HA in order for HA to detect Tesla is at home.
 Settings > System > General > Edit location
 
 
+## Example to create charger effective voltage sensor for 3-phase system
+Assuming your system has following entities,
+
+- sensor.line_voltage
+- sensor.number_of_active_lines
+
+```
+Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
+Name: Charger effective voltage
+State template: {{ states('sensor.line_voltage')|int * states('sensor.number_of_active_lines')|int }}
+Unit of measurement: V
+Device class: Power
+State class: Measurement
+```
+
+
 ## Daily car charge limit settings
 
 - If set daily car charge limit is toggled off, charge limit will be set according to the Tesla app.
