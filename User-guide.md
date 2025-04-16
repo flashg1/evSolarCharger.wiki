@@ -31,12 +31,10 @@ house_extra_entity: number.charge_limit
 generation_entity: sensor.solar_power_production
 generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 ```
-![Screenshot_20250411-090827](https://github.com/user-attachments/assets/d1d7da7f-18ef-44a5-818d-d99672d6d5ad)
+![image](https://github.com/user-attachments/assets/68bad058-e8b6-46b1-9208-a4d300152344)
 
 ### Dashboard EV solar charger control
-
 The running instance count shows whether the automation is running or not.
-
 ```
 type: entities
 entities:
@@ -67,6 +65,7 @@ entities:
 title: Tesla solar charger
 show_header_toggle: true
 ```
+![image](https://github.com/user-attachments/assets/57a4e821-68b1-4925-b320-437470ae3e8b)
 
 ### Dashboard EV charge limit 7 days schedule
 ```
