@@ -91,13 +91,13 @@ Settings > Automations and scenes > Scenes > Create scene, eg.
 ```
 Name: [YourEvName]_charge_limit_defaults
 Entities:
- input_number.[YourEvName]_monday
- input_number.[YourEvName]_tuesday
- input_number.[YourEvName]_wednesday
- input_number.[YourEvName]_thursday
- input_number.[YourEvName]_friday
- input_number.[YourEvName]_saturday
- input_number.[YourEvName]_sunday
+ input_number.[YourEvName]_charge_limit_monday
+ input_number.[YourEvName]_charge_limit_tuesday
+ input_number.[YourEvName]_charge_limit_wednesday
+ input_number.[YourEvName]_charge_limit_thursday
+ input_number.[YourEvName]_charge_limit_friday
+ input_number.[YourEvName]_charge_limit_saturday
+ input_number.[YourEvName]_charge_limit_sunday
 ```
 Note: Use scene editor to modify defaults.
 
