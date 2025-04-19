@@ -8,9 +8,7 @@ By design, there are only 2 triggers that can start this automation,
 
 This will then switch on the charger once to begin the charging process. On sunset at specified elevation, or when it reaches the desired charge limit, it will then switch off the charger once to end the charging process.
 
-To determine if the automation is running or not, you might want to add the following to your dashboard,
-
-https://github.com/flashg1/evSolarCharger/wiki/User-guide#dashboard-ev-solar-charger-control
+To determine if the automation is running or not, you might want to add [this](https://github.com/flashg1/evSolarCharger/wiki/User-guide#dashboard-ev-solar-charger-control) to your dashboard to show the automation running instance count.
 
 This automation should be controlled on the HA side only.  The Tesla side of things can have its own config, eg. schedule charging, etc, and may have different objectives. It is best to keep the 2 sides separate.
 
