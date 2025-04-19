@@ -12,7 +12,7 @@ Similar suggestion from this [thread](https://github.com/flashg1/TeslaSolarCharg
 See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-api) from pkuehnel on Bluetooth device placement.  Try [evSolarCharger](https://github.com/flashg1/evSolarCharger), select "Tesla BLE MQTT API" and set "Wait status update" to 25 seconds.
 
 ## How to change Tesla Fleet API update frequency?
-See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).
+See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).  See [suggestion](https://github.com/flashg1/evSolarCharger/wiki/Configuration#tesla-fleet-api-charging-status-not-up-to-date).
 
 ## How to change Enphase update frequency?
 See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling-interval).
