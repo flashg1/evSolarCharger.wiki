@@ -74,17 +74,17 @@ entities:
   - entity: input_boolean.[YourEvName]_set_daily_charge_limit
   - entity: input_boolean.[YourEvName]_adjust_charge_limit_based_on_weather
   - entity: input_button.[YourEvName]_charge_limit_restore_defaults
-  - entity: input_number.[YourEvName]_monday
-  - entity: input_number.[YourEvName]_tuesday
-  - entity: input_number.[YourEvName]_wednesday
-  - entity: input_number.[YourEvName]_thursday
-  - entity: input_number.[YourEvName]_friday
-  - entity: input_number.[YourEvName]_saturday
-  - entity: input_number.[YourEvName]_sunday
+  - entity: input_number.[YourEvName]_charge_limit_monday
+  - entity: input_number.[YourEvName]_charge_limit_tuesday
+  - entity: input_number.[YourEvName]_charge_limit_wednesday
+  - entity: input_number.[YourEvName]_charge_limit_thursday
+  - entity: input_number.[YourEvName]_charge_limit_friday
+  - entity: input_number.[YourEvName]_charge_limit_saturday
+  - entity: input_number.[YourEvName]_charge_limit_sunday
 title: [YourEvName] charge limit
 show_header_toggle: false
 ```
-![image](https://github.com/user-attachments/assets/0d0349e4-6ceb-4e6d-ad21-4b52277950cf)
+![image](https://github.com/user-attachments/assets/b9dd26c5-8cb5-428d-83e6-8f950a76085e)
 
 #### Create permanent scene to set charge limit defaults
 Settings > Automations and scenes > Scenes > Create scene, eg.
