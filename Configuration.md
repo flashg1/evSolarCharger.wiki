@@ -23,7 +23,7 @@ Device class: Voltage
 State class: Measurement
 ```
 
-See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussioncomment-12910041) from @andrut1291 on Tesla Fleet API for 3-phase detection.
+See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussioncomment-12910041) from  on Tesla Fleet API for 3-phase detection.
 
 ## Daily car charge limit settings
 
