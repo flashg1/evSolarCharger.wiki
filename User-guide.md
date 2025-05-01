@@ -73,6 +73,7 @@ type: entities
 entities:
   - entity: input_boolean.[YourEvName]_set_daily_charge_limit
   - entity: input_boolean.[YourEvName]_adjust_charge_limit_based_on_weather
+  - entity: input_datetime.[YourEvName]_next_charge_time_trigger
   - entity: input_button.[YourEvName]_charge_limit_restore_defaults
   - entity: input_number.[YourEvName]_charge_limit_monday
   - entity: input_datetime.[YourEvName]_charge_completion_time_monday
