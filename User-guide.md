@@ -75,16 +75,24 @@ entities:
   - entity: input_boolean.[YourEvName]_adjust_charge_limit_based_on_weather
   - entity: input_button.[YourEvName]_charge_limit_restore_defaults
   - entity: input_number.[YourEvName]_charge_limit_monday
+  - entity: input_datetime.[YourEvName]_charge_completion_time_monday
   - entity: input_number.[YourEvName]_charge_limit_tuesday
+  - entity: input_datetime.[YourEvName]_charge_completion_time_tuesday
   - entity: input_number.[YourEvName]_charge_limit_wednesday
+  - entity: input_datetime.[YourEvName]_charge_completion_time_wednesday
   - entity: input_number.[YourEvName]_charge_limit_thursday
+  - entity: input_datetime.[YourEvName]_charge_completion_time_thursday
   - entity: input_number.[YourEvName]_charge_limit_friday
+  - entity: input_datetime.[YourEvName]_charge_completion_time_friday
   - entity: input_number.[YourEvName]_charge_limit_saturday
+  - entity: input_datetime.[YourEvName]_charge_completion_time_saturday
   - entity: input_number.[YourEvName]_charge_limit_sunday
+  - entity: input_datetime.[YourEvName]_charge_completion_time_sunday
+
 title: [YourEvName] charge limit
 show_header_toggle: false
 ```
-![image](https://github.com/user-attachments/assets/b9dd26c5-8cb5-428d-83e6-8f950a76085e)
+![image](https://github.com/user-attachments/assets/ae56955e-c015-440c-ba59-d10e4df91b8b)
 
 #### Create permanent scene to set charge limit defaults
 Settings > Automations and scenes > Scenes > Create scene, eg.
@@ -98,6 +106,14 @@ Entities:
  input_number.[YourEvName]_charge_limit_friday
  input_number.[YourEvName]_charge_limit_saturday
  input_number.[YourEvName]_charge_limit_sunday
+ input_datetime.[YourEvName]_charge_completion_time_monday
+ input_datetime.[YourEvName]_charge_completion_time_tuesday
+ input_datetime.[YourEvName]_charge_completion_time_wednesday
+ input_datetime.[YourEvName]_charge_completion_time_thursday
+ input_datetime.[YourEvName]_charge_completion_time_friday
+ input_datetime.[YourEvName]_charge_completion_time_saturday
+ input_datetime.[YourEvName]_charge_completion_time_sunday
+
 ```
 Note: Use scene editor to modify defaults.
 
