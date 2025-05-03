@@ -36,7 +36,7 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 ## How to determine battery maximum charge speed?
 Calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get the average.
 
-Suggestion is to get the required data using the trace file from an actual charging session.  See below for sample output.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
+Suggest to get the required data using the trace file from an actual charging session.  See below for sample output.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
 ```
 egrep 'nowTime|e_evBatteryLevel|e_evChargeLimit' trace\ automation.tesla23m3_solar_charger_automation\ 2025-05-03T13_54_37.000611+00_00.json
 
