@@ -4,6 +4,8 @@
 
 https://github.com/reptilex/tesla-style-solar-power-card
 
+![image](https://github.com/user-attachments/assets/68bad058-e8b6-46b1-9208-a4d300152344)
+
 ```
 type: custom:tesla-style-solar-power-card
 name: Power usage
@@ -31,10 +33,11 @@ house_extra_entity: number.charge_limit
 generation_entity: sensor.solar_power_production
 generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 ```
-![image](https://github.com/user-attachments/assets/68bad058-e8b6-46b1-9208-a4d300152344)
 
 ### Dashboard EV solar charger control
 The running instance count shows whether the automation is running or not.
+
+![image](https://github.com/user-attachments/assets/57a4e821-68b1-4925-b320-437470ae3e8b)
 ```
 type: entities
 entities:
@@ -65,9 +68,9 @@ entities:
 title: Tesla solar charger
 show_header_toggle: true
 ```
-![image](https://github.com/user-attachments/assets/57a4e821-68b1-4925-b320-437470ae3e8b)
 
 ### Dashboard EV charge limit control
+![image](https://github.com/user-attachments/assets/15e74b81-888f-4a72-aa96-0f0475aa9956)
 ```
 type: entities
 entities:
@@ -78,10 +81,11 @@ entities:
 title: Charge limit control
 show_header_toggle: false
 ```
-![image](https://github.com/user-attachments/assets/15e74b81-888f-4a72-aa96-0f0475aa9956)
 
 ### Dashboard EV charge limit 7 days schedule
 Install Lovelace [card-mod](https://github.com/thomasloven/lovelace-card-mod) card to remove margins for icon and name in order to fit time into 2-column Grid card.
+
+![image](https://github.com/user-attachments/assets/8564a55a-8385-4833-a0dc-a88cac2c05b7)
 ```
 square: false
 type: grid
@@ -307,7 +311,6 @@ cards:
 columns: 2
 title: Charge schedule
 ```
-![image](https://github.com/user-attachments/assets/8564a55a-8385-4833-a0dc-a88cac2c05b7)
 
 
 #### Create permanent scene to set charge limit defaults
