@@ -71,29 +71,242 @@ show_header_toggle: true
 ```
 type: entities
 entities:
-  - entity: input_boolean.[YourEvName]_set_daily_charge_limit
-  - entity: input_boolean.[YourEvName]_adjust_charge_limit_based_on_weather
+  - entity: input_boolean.[YourEvName]_set_daily_car_charge_limit
+  - entity: input_boolean.[YourEvName]_adjust_charge_based_on_weather
   - entity: input_datetime.[YourEvName]_next_charge_time_trigger
   - entity: input_button.[YourEvName]_charge_limit_restore_defaults
-  - entity: input_number.[YourEvName]_charge_limit_monday
-  - entity: input_datetime.[YourEvName]_charge_completion_time_monday
-  - entity: input_number.[YourEvName]_charge_limit_tuesday
-  - entity: input_datetime.[YourEvName]_charge_completion_time_tuesday
-  - entity: input_number.[YourEvName]_charge_limit_wednesday
-  - entity: input_datetime.[YourEvName]_charge_completion_time_wednesday
-  - entity: input_number.[YourEvName]_charge_limit_thursday
-  - entity: input_datetime.[YourEvName]_charge_completion_time_thursday
-  - entity: input_number.[YourEvName]_charge_limit_friday
-  - entity: input_datetime.[YourEvName]_charge_completion_time_friday
-  - entity: input_number.[YourEvName]_charge_limit_saturday
-  - entity: input_datetime.[YourEvName]_charge_completion_time_saturday
-  - entity: input_number.[YourEvName]_charge_limit_sunday
-  - entity: input_datetime.[YourEvName]_charge_completion_time_sunday
-
-title: [YourEvName] charge limit
+title: Charge limit config
 show_header_toggle: false
 ```
-![image](https://github.com/user-attachments/assets/ae56955e-c015-440c-ba59-d10e4df91b8b)
+![image](https://github.com/user-attachments/assets/b4048696-f4d6-4d90-80a8-889d88bd4f33)
+
+```
+square: false
+type: grid
+cards:
+  - type: entities
+    entities:
+      - entity: input_number.[YourEvName]_charge_limit_monday
+        name: Monday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_number.[YourEvName]_charge_limit_tuesday
+        name: Tuesday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_number.[YourEvName]_charge_limit_wednesday
+        name: Wednesday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_number.[YourEvName]_charge_limit_thursday
+        name: Thursday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_number.[YourEvName]_charge_limit_friday
+        name: Friday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_number.[YourEvName]_charge_limit_saturday
+        name: Saturday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_number.[YourEvName]_charge_limit_sunday
+        name: Sunday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+    show_header_toggle: false
+    title: Limit
+  - type: entities
+    entities:
+      - entity: input_datetime.[YourEvName]_charge_completion_time_monday
+        name: Monday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+                div {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_datetime.[YourEvName]_charge_completion_time_tuesday
+        name: Tuesday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+                div {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_datetime.[YourEvName]_charge_completion_time_wednesday
+        name: Wednesday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+                div {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_datetime.[YourEvName]_charge_completion_time_thursday
+        name: Thursday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+                div {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_datetime.[YourEvName]_charge_completion_time_friday
+        name: Friday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+                div {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_datetime.[YourEvName]_charge_completion_time_saturday
+        name: Saturday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+                div {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+      - entity: input_datetime.[YourEvName]_charge_completion_time_sunday
+        name: Sunday
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+                div {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
+    show_header_toggle: true
+    title: End time
+columns: 2
+title: Charge schedule
+```
+![image](https://github.com/user-attachments/assets/8564a55a-8385-4833-a0dc-a88cac2c05b7)
+
 
 #### Create permanent scene to set charge limit defaults
 Settings > Automations and scenes > Scenes > Create scene, eg.
