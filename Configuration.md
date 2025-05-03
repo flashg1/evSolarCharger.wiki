@@ -33,6 +33,21 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 - If charge car based on weather is enabled, daily car charge limit and weather provider settings must be configured.
 
 
+## How to determine battery maximum charge speed?
+Calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get the average.
+
+Suggestion is to get the required data using the trace file from an actual charging session.  See below for sample output.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
+```
+egrep 'nowTime|e_evBatteryLevel|e_evChargeLimit' trace\ automation.tesla23m3_solar_charger_automation\ 2025-05-03T13_54_37.000611+00_00.json
+
+            "nowTime": "2025-05-03 23:57:58.192492+10:00",
+            "debug_states": "e_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = -72.2\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 70\ne_evChargeLimit = 72",
+
+            "nowTime": "2025-05-03 23:57:58.192492+10:00",
+            "debug_states": "e_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = -72.2\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 70\ne_evChargeLimit = 72"
+```
+
+
 ## Tesla Fleet API charging status not up-to-date
 I am not using Tesla Fleet API, so I am not sure what configuration is required for Tesla Fleet API to work with evSolarCharger.  I suspect charging status might not be up-to-date during the charging process.  If so, I suggest to create a helper button and assign to "EV button force update Home Assistant" when configuring the Blueprint.  See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).  Happy for any user feedback for improvement.
 
