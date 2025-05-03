@@ -67,7 +67,7 @@ show_header_toggle: true
 ```
 ![image](https://github.com/user-attachments/assets/57a4e821-68b1-4925-b320-437470ae3e8b)
 
-### Dashboard EV charge limit 7 days schedule
+### Dashboard EV charge limit control
 ```
 type: entities
 entities:
@@ -80,6 +80,8 @@ show_header_toggle: false
 ```
 ![image](https://github.com/user-attachments/assets/b4048696-f4d6-4d90-80a8-889d88bd4f33)
 
+### Dashboard EV charge limit 7 days schedule
+Needs Lovelace [card-mod](https://github.com/thomasloven/lovelace-card-mod) card.
 ```
 square: false
 type: grid
