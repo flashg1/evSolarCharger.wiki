@@ -75,13 +75,13 @@ entities:
   - entity: input_boolean.[YourEvName]_adjust_charge_based_on_weather
   - entity: input_datetime.[YourEvName]_next_charge_time_trigger
   - entity: input_button.[YourEvName]_charge_limit_restore_defaults
-title: Charge limit config
+title: Charge limit control
 show_header_toggle: false
 ```
-![image](https://github.com/user-attachments/assets/b4048696-f4d6-4d90-80a8-889d88bd4f33)
+![image](https://github.com/user-attachments/assets/15e74b81-888f-4a72-aa96-0f0475aa9956)
 
 ### Dashboard EV charge limit 7 days schedule
-Needs Lovelace [card-mod](https://github.com/thomasloven/lovelace-card-mod) card.
+Install Lovelace [card-mod](https://github.com/thomasloven/lovelace-card-mod) card to remove margins for icon and name in order to fit time into 2-column Grid card.
 ```
 square: false
 type: grid
