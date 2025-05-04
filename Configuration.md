@@ -55,14 +55,14 @@ Example caculation:
 {% set time3 = '2025-05-04 13:22:33.603566+10:00' %}
 {% set speed1 = ( time2 | as_timestamp - time1 | as_timestamp) / 60 / 60 %}
 {% set speed2 = ( time3 | as_timestamp - time2 | as_timestamp) / 60 / 60 %}
-Battery maximum charge speed to 56% = {{ speed1 }}
-Battery maximum charge speed to 57% = {{ speed2 }}
-Average battery maximum charge speed = {{ (speed1 + speed2)/2 }}
+Battery maximum charge speed to 56% = {{ speed1 }} hour/percent
+Battery maximum charge speed to 57% = {{ speed2 }} hour/percent
+Average battery maximum charge speed = {{ (speed1 + speed2)/2 }} hour/percent
 
 Result:
-Battery maximum charge speed to 56% = 0.1703931083281835
-Battery maximum charge speed to 57% = 0.15574243472682106
-Average battery maximum charge speed = 0.1630677715275023
+Battery maximum charge speed to 56% = 0.1703931083281835 hour/percent
+Battery maximum charge speed to 57% = 0.15574243472682106 hour/percent
+Average battery maximum charge speed = 0.1630677715275023 hour/percent
 ```
 Note: Trace file only records the last 20 iterations.
 
