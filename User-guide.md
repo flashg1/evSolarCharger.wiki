@@ -51,10 +51,6 @@ entities:
     name: Last triggered
   - entity: input_button.[YourEvName]_start_solar_charger
   - entity: binary_sensor.charger
-  - entity: input_boolean.[YourEvName]_secondary_power_source
-  - entity: input_number.[YourEvName]_charger_minimum_current
-  - entity: input_number.[YourEvName]_power_offset
-  - entity: input_boolean.[YourEvName]_stop_charging
   - entity: button.wake_up
   - entity: button.force_data_update
   - entity: device_tracker.location_tracker
@@ -74,7 +70,7 @@ show_header_toggle: true
 ```
 type: entities
 entities:
-  - entity: input_boolean.[YourEvName]_charge_from_grid
+  - entity: input_boolean.[YourEvName]_secondary_power_source
   - entity: input_number.[YourEvName]_charger_minimum_current
   - entity: input_number.[YourEvName]_power_offset
   - entity: input_boolean.[YourEvName]_stop_charging
