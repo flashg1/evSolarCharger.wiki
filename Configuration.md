@@ -36,12 +36,13 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 ## How to determine battery maximum charge speed?
 Calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get an average.
 
-Suggest to get the required data using trace file from an actual charging session.  See below for sample output.  Use nowTime and e_evBatteryLevel values to determine duration required to increase battery level by one percent.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
+Suggest to get the required data using trace file from an actual charging session.  See below for sample output.  Use nowTime and batteryChargeLevel values to determine duration required to increase battery level by one percent.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
 ```
-egrep debug_newStates [trace file]
+egrep debug_chargeCurrent [trace file]
 
-            "debug_newStates": "nowTime = 2025-05-04 12:09:33.510503+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = on\ne_sunElevation = 40.22\ne_evHomeState = Not defined\ne_chargerConnectState = Charging\ne_chargerSwitch = on\ne_chargerChargeState = Charging\ne_evBatteryLevel = 56\ne_evChargeLimit = 60.0",
+            "debug_chargeCurrent": "nowTime = 2025-05-04 14:06:37.609134+10:00\nchargeEndTime = 2025-05-04 14:25:00+10:00\nbatteryChargeLimit = 60.0\nbatteryChargeLevel = 58.0\navailableChargeDuration = 1102.3908660411835\nneedChargeDuration = 1244.16\nisDaylightHour = True\nbatteryChargeCurrent = 15\noldChargeCurrent = 15\nchargerMinCurrent = 15\npowerOffset = 0\nfeedbackLoopPower = 1662.0\nchargerEffectiveVoltage = 230.0\nallPowerNet = 1731.0\nallCurrentNet = 7.526086956521739\nproposeChargeCurrent = 15\nnewChargeCurrent = 15"
 ```
+Note: Trace file only records the last 20 iterations.
 
 
 ## Tesla Fleet API charging status not up-to-date
