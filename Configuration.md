@@ -36,11 +36,19 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 ## How to determine battery maximum charge speed?
 Calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get an average.
 
-Suggest to get the required data using trace file from an actual charging session.  See below for sample output.  Use nowTime and batteryChargeLevel values to determine duration required to increase battery level by one percent.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
+Suggest to get the required data using trace file from an actual charging session.  See below for sample output and calculation.  Use nowTime and e_batteryLevel values to determine duration required to increase battery level by one percent.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
 ```
-egrep debug_chargeCurrent [trace file]
+egrep debug_newStates [trace file]
 
-            "debug_chargeCurrent": "nowTime = 2025-05-04 14:06:37.609134+10:00\nchargeEndTime = 2025-05-04 14:25:00+10:00\nbatteryChargeLimit = 60.0\nbatteryChargeLevel = 58.0\navailableChargeDuration = 1102.3908660411835\nneedChargeDuration = 1244.16\nisDaylightHour = True\nbatteryChargeCurrent = 15\noldChargeCurrent = 15\nchargerMinCurrent = 15\npowerOffset = 0\nfeedbackLoopPower = 1662.0\nchargerEffectiveVoltage = 230.0\nallPowerNet = 1731.0\nallCurrentNet = 7.526086956521739\nproposeChargeCurrent = 15\nnewChargeCurrent = 15"
+            "debug_newStates": "nowTime = 2025-05-04 14:09:41.241851+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 30.71\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_batteryLevel = 59\ne_chargeLimit = 60"
+.
+.
+            "debug_newStates": "nowTime = 2025-05-04 14:24:00.271878+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 29.1\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = off\ne_chargerChargeState = off\ne_batteryLevel = 60\ne_chargeLimit = 60"
+```
+Example caculation,
+```
+battery maximum charge speed = {{ ('2025-05-04 14:24:00.271878+10:00' | as_timestamp - '2025-05-04 14:09:41.241851+10:00' | as_timestamp) / 60 / 60 }}
+battery maximum charge speed = 0.2386 hour/percent
 ```
 Note: Trace file only records the last 20 iterations.
 
