@@ -40,15 +40,28 @@ Suggest to get the required data using trace file from an actual charging sessio
 ```
 egrep debug_newStates [trace file]
 
-            "debug_newStates": "nowTime = 2025-05-04 14:09:41.241851+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 30.71\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_batteryLevel = 59\ne_chargeLimit = 60"
+            "debug_newStates": "nowTime = 2025-05-04 13:02:59.515611+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 37.78\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 55\ne_evChargeLimit = 60",
 .
 .
-            "debug_newStates": "nowTime = 2025-05-04 14:24:00.271878+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 29.1\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = off\ne_chargerChargeState = off\ne_batteryLevel = 60\ne_chargeLimit = 60"
+            "debug_newStates": "nowTime = 2025-05-04 13:13:12.930801+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 36.82\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 56\ne_evChargeLimit = 60"
+.
+.
+            "debug_newStates": "nowTime = 2025-05-04 13:22:33.603566+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 36.1\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 57\ne_evChargeLimit = 60"
+
+
 ```
 Example caculation,
 ```
-battery maximum charge speed = {{ ('2025-05-04 14:24:00.271878+10:00' | as_timestamp - '2025-05-04 14:09:41.241851+10:00' | as_timestamp) / 60 / 60 }}
-battery maximum charge speed = 0.2386 hour/percent
+{%set speed1 = ('2025-05-04 13:13:12.930801+10:00' | as_timestamp - '2025-05-04 13:02:59.515611+10:00' | as_timestamp) / 60 / 60 %}
+{%set speed2 = ('2025-05-04 13:22:33.603566+10:00' | as_timestamp - '2025-05-04 13:13:12.930801+10:00' | as_timestamp) / 60 / 60 %}
+Battery maximum charge speed to 56% = {{ speed1 }}
+Battery maximum charge speed to 57% = {{ speed2 }}
+Average battery maximum charge speed = {{ (speed1 + speed2)/2 }}
+
+Result:
+Battery maximum charge speed to 56% = 0.1703931083281835
+Battery maximum charge speed to 57% = 0.15574243472682106
+Average battery maximum charge speed = 0.1630677715275023
 ```
 Note: Trace file only records the last 20 iterations.
 
