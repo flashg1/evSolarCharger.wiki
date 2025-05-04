@@ -69,16 +69,20 @@ title: Tesla solar charger
 show_header_toggle: true
 ```
 
-### Dashboard EV charge limit control
-![image](https://github.com/user-attachments/assets/15e74b81-888f-4a72-aa96-0f0475aa9956)
+### Dashboard EV charge control
+![image](https://github.com/user-attachments/assets/9b0b91c7-9cd5-4ebe-8d4f-75d48793086a)
 ```
 type: entities
 entities:
-  - entity: input_boolean.[YourEvName]_set_daily_car_charge_limit
-  - entity: input_boolean.[YourEvName]_adjust_charge_based_on_weather
+  - entity: input_boolean.[YourEvName]_charge_from_grid
+  - entity: input_number.[YourEvName]_charger_minimum_current
+  - entity: input_number.[YourEvName]_power_offset
+  - entity: input_boolean.[YourEvName]_stop_charging
+  - entity: input_boolean.[YourEvName]_set_daily_charge_limit
+  - entity: input_boolean.[YourEvName]_adjust_charge_limit_based_on_weather
   - entity: input_datetime.[YourEvName]_next_charge_time_trigger
   - entity: input_button.[YourEvName]_charge_limit_restore_defaults
-title: Charge limit control
+title: Charge control
 show_header_toggle: false
 ```
 
