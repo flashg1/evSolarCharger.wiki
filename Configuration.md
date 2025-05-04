@@ -34,14 +34,13 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 
 
 ## How to determine battery maximum charge speed?
-Calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get the average.
+Calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get an average.
 
-Suggest to get the required data using trace file from an actual charging session.  See below for sample output.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
+Suggest to get the required data using trace file from an actual charging session.  See below for sample output.  Use nowTime and e_evBatteryLevel values to determine duration required to increase battery level by one percent.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
 ```
-egrep 'nowTime|e_evBatteryLevel|e_evChargeLimit' trace\ automation.tesla23m3_solar_charger_automation\ 2025-05-03T13_54_37.000611+00_00.json
+egrep debug_newStates [trace file]
 
-            "nowTime": "2025-05-03 23:57:58.192492+10:00",
-            "debug_states": "e_stopCharger = off\ne_useSecondaryPowerSource = on\ne_sunElevation = -72.2\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 70\ne_evChargeLimit = 72",
+            "debug_newStates": "nowTime = 2025-05-04 12:09:33.510503+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = on\ne_sunElevation = 40.22\ne_evHomeState = Not defined\ne_chargerConnectState = Charging\ne_chargerSwitch = on\ne_chargerChargeState = Charging\ne_evBatteryLevel = 56\ne_evChargeLimit = 60.0",
 ```
 
 
