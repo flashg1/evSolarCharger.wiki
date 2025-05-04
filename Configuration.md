@@ -64,7 +64,7 @@ Battery maximum charge speed to 56% = 0.1703931083281835 hour/percent
 Battery maximum charge speed to 57% = 0.15574243472682106 hour/percent
 Average battery maximum charge speed = 0.1630677715275023 hour/percent
 ```
-Note: Trace file only records the last 20 iterations.
+Note: Trace file only records the last 20 iterations.  See [here](https://github.com/flashg1/evSolarCharger/wiki/Debugging#how-to-debug-the-automation-if-something-is-not-right) on how to get the trace file.
 
 
 ## Tesla Fleet API charging status not up-to-date
