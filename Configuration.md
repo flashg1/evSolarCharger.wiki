@@ -41,10 +41,10 @@ Suggest to get the required data using trace file from an actual charging sessio
 egrep 'nowTime|e_evBatteryLevel|e_evChargeLimit' trace\ automation.tesla23m3_solar_charger_automation\ 2025-05-03T13_54_37.000611+00_00.json
 
             "nowTime": "2025-05-03 23:57:58.192492+10:00",
-            "debug_states": "e_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = -72.2\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 70\ne_evChargeLimit = 72",
+            "debug_states": "e_stopCharger = off\ne_useSecondaryPowerSource = on\ne_sunElevation = -72.2\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 70\ne_evChargeLimit = 72",
 
             "nowTime": "2025-05-03 23:57:58.192492+10:00",
-            "debug_states": "e_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = -72.2\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 70\ne_evChargeLimit = 72"
+            "debug_states": "e_stopCharger = off\ne_useSecondaryPowerSource = on\ne_sunElevation = -72.2\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 70\ne_evChargeLimit = 72"
 ```
 
 
