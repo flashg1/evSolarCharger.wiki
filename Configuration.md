@@ -50,8 +50,11 @@ egrep debug_newStates [trace file]
 ```
 Example caculation:
 ```
-{%set speed1 = ('2025-05-04 13:13:12.930801+10:00' | as_timestamp - '2025-05-04 13:02:59.515611+10:00' | as_timestamp) / 60 / 60 %}
-{%set speed2 = ('2025-05-04 13:22:33.603566+10:00' | as_timestamp - '2025-05-04 13:13:12.930801+10:00' | as_timestamp) / 60 / 60 %}
+{% set time1 = '2025-05-04 13:02:59.515611+10:00' %}
+{% set time2 = '2025-05-04 13:13:12.930801+10:00' %}
+{% set time3 = '2025-05-04 13:22:33.603566+10:00' %}
+{% set speed1 = ( time2 | as_timestamp - time1 | as_timestamp) / 60 / 60 %}
+{% set speed2 = ( time3 | as_timestamp - time2 | as_timestamp) / 60 / 60 %}
 Battery maximum charge speed to 56% = {{ speed1 }}
 Battery maximum charge speed to 57% = {{ speed2 }}
 Average battery maximum charge speed = {{ (speed1 + speed2)/2 }}
