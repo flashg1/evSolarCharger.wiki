@@ -1,10 +1,11 @@
 
 ## evSolarCharger automation triggers
 
-By design, there are only 2 triggers that can start this automation,
+By design, there are only 3 triggers that can start this automation,
 
-- On sunrise at specified elevation, or
+- On sunrise at specified elevation.
 - When you plug in the charger.
+- Next time trigger set by this automation to meet tomorrow's charge end time if set.
 
 This will then switch on the charger once to begin the charging process. On sunset at specified elevation, or when it reaches the desired charge limit, it will then switch off the charger once to end the charging process.
 
