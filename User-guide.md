@@ -83,7 +83,7 @@ show_header_toggle: false
 ```
 
 ### Dashboard EV charge limit 7 days schedule
-Install Lovelace [card-mod](https://github.com/thomasloven/lovelace-card-mod) card to remove left margins for icon and name in order to fit time into 2-column Grid card.
+Install Lovelace [card-mod](https://github.com/thomasloven/lovelace-card-mod) card to remove left margins for icon and name in order to fit time into 2-column Grid card.  (Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.)
 
 ![image](https://github.com/user-attachments/assets/0352b5ba-7190-451a-b5a9-ad76781ff5f1)
 ```
