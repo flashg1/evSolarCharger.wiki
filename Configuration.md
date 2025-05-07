@@ -25,12 +25,13 @@ State class: Measurement
 
 See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussioncomment-12910041) from @andrut1291 for 3-phase detection using Tesla Fleet API hidden entity "binary_sensor.charger_has_multiple_phases".
 
+
 ## Daily car charge limit settings
 
 - If set daily car charge limit is toggled off, charge limit will be set according to the Tesla app.
 - If set daily car charge limit is toggled on and charge car based on weather is disabled, charge limit will be set according to the limit configured for the day.
 - If set daily car charge limit is toggled on and charge car based on weather is enabled, charge limit will be adjusted to the highest limit set within the rainy forecast period taking into account the car charge limit on bad weather setting.
-- Automatically adjust to a higher charge limit today if today has no charge completion time and next 3 days have higher charge limit.  The objective is to decrease the charge limit difference between days.
+- Automatically adjust to a higher charge limit today if today has no charge completion time and next 3 days have higher charge limit.  The day before the highest charge limit day will be set 5% below the highest charge limit to reduce the difference for the next day, otherwise it will be set to (N*10)% below the highest charge limit where N is the number of days before the highest charge limit day.
 - If charge car based on weather is enabled, daily car charge limit and weather provider settings must be configured.
 
 
