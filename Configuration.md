@@ -66,6 +66,25 @@ Battery maximum charge speed to 56% = 0.1703931083281835 hour/percent
 Battery maximum charge speed to 57% = 0.15574243472682106 hour/percent
 Average battery maximum charge speed = 0.1630677715275023 hour/percent
 ```
+
+```
+{% set time1 = '2025-05-04 13:02:59.515611+10:00' %}
+{% set time2 = '2025-05-04 13:13:12.930801+10:00' %}
+{% set time3 = '2025-05-04 13:22:33.603566+10:00' %}
+{% set speed1 = 60 * 60 / (time2 | as_timestamp - time1 | as_timestamp) %}
+{% set speed2 = 60 * 60 / (time3 | as_timestamp - time2 | as_timestamp) %}
+{% set avSpeed = (speed1 + speed2) / 2 %}
+Battery maximum charge speed to 56% = {{ speed1 }} percent/hour
+Battery maximum charge speed to 57% = {{ speed2 }} percent/hour
+Average battery maximum charge speed = {{ avSpeed }} percent/hour
+onePercentChargeDuration: {{ 60 * 60 / avSpeed }} seconds
+
+Result:
+Battery maximum charge speed to 56% = 5.868781958446128 percent/hour
+Battery maximum charge speed to 57% = 6.420857627877997 percent/hour
+Average battery maximum charge speed = 6.144819793162062 percent/hour
+onePercentChargeDuration: 585.8593288620228 seconds
+```
 Note: Trace file only records the last 20 iterations.  See [here](https://github.com/flashg1/evSolarCharger/wiki/Debugging#how-to-debug-the-automation-if-something-is-not-right) on how to get the trace file.
 
 
