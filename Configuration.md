@@ -50,7 +50,7 @@ egrep debug_newStates [trace file]
 .
             "debug_newStates": "nowTime = 2025-05-04 13:22:33.603566+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 36.1\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 57\ne_evChargeLimit = 60"
 ```
-Example maximum charge speed calculation using 15A maximum charge current:
+Example maximum charge speed calculation for 15A maximum charge current:
 ```
 {% set time1 = '2025-05-04 13:02:59.515611+10:00' %}
 {% set time2 = '2025-05-04 13:13:12.930801+10:00' %}
