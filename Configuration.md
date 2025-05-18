@@ -36,7 +36,7 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 
 
 ## How to determine battery maximum charge speed?
-To determine battery maximum charge speed in percentage rise in battery charge level per hour, calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get an average.
+To determine battery maximum charge speed in battery charge level percentage rise per hour, calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get an average.
 
 Suggest to get the required data using trace file from an actual charging session.  See below for sample output and calculation.  Use nowTime and e_batteryLevel values to determine duration required to increase battery level by one percent.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
 ```
