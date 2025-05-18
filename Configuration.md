@@ -36,7 +36,7 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 
 
 ## How to determine battery maximum charge speed?
-Calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get an average.
+To determine battery maximum charge speed in percentage rise in battery charge level per hour, calculate how long it takes for the battery level to increase by one percent when charging battery using maximum current.  Do it a few times to get an average.
 
 Suggest to get the required data using trace file from an actual charging session.  See below for sample output and calculation.  Use nowTime and e_batteryLevel values to determine duration required to increase battery level by one percent.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
 ```
@@ -51,22 +51,6 @@ egrep debug_newStates [trace file]
             "debug_newStates": "nowTime = 2025-05-04 13:22:33.603566+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 36.1\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 57\ne_evChargeLimit = 60"
 ```
 Example calculation:
-```
-{% set time1 = '2025-05-04 13:02:59.515611+10:00' %}
-{% set time2 = '2025-05-04 13:13:12.930801+10:00' %}
-{% set time3 = '2025-05-04 13:22:33.603566+10:00' %}
-{% set speed1 = ( time2 | as_timestamp - time1 | as_timestamp) / 60 / 60 %}
-{% set speed2 = ( time3 | as_timestamp - time2 | as_timestamp) / 60 / 60 %}
-Battery maximum charge speed to 56% = {{ speed1 }} hour/percent
-Battery maximum charge speed to 57% = {{ speed2 }} hour/percent
-Average battery maximum charge speed = {{ (speed1 + speed2)/2 }} hour/percent
-
-Result:
-Battery maximum charge speed to 56% = 0.1703931083281835 hour/percent
-Battery maximum charge speed to 57% = 0.15574243472682106 hour/percent
-Average battery maximum charge speed = 0.1630677715275023 hour/percent
-```
-
 ```
 {% set time1 = '2025-05-04 13:02:59.515611+10:00' %}
 {% set time2 = '2025-05-04 13:13:12.930801+10:00' %}
