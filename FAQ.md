@@ -25,3 +25,6 @@ Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
 
 ## What are valid values for Tesla car charge limit?
 Between 50% and 100% inclusive.
+
+## Tesla 12V battery
+See [here](https://tesla-info.com/blog/tesla-flat-battery.php).
