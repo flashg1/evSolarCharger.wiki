@@ -367,7 +367,7 @@ Possible work-arounds:
 
 - Run the automation manually by selecting the automation and then select "Run Actions".
 - Plug in the charger and then press the "Wake up" button follow the "Force data update" button.
-- Create a button to manually start the automation.  See below.
+- Create a [button](https://github.com/flashg1/evSolarCharger/wiki/User-guide#how-to-create-a-button-in-ha-for-manually-starting-the-automation) to manually start the automation.  See below.
 - Install the "Ping" addon to ping the IP address of the car, and then run an [automation]() to wake up and force update HA on first ping response.
 
 Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
@@ -396,5 +396,55 @@ actions:
       skip_condition: true
     target:
       entity_id: automation.[YourEvName]_solar_charger_automation
+mode: single
+```
+
+
+## Use "Ping" for car presence detection while car is awake
+Install the "Ping (ICMP)" addon integration, and then configure it to ping the static IP address of your car.  The first ping response will trigger the following automation to wake up and force update HA on latest car status.
+```
+alias: [YourEvCarName] presence update
+description: "Wake up car and force update HA if charger is plugged in within 15 minutes of first ping response."
+triggers:
+  - trigger: state
+    entity_id:
+      - binary_sensor.[YourEvIpAddress]
+    to: "on"
+conditions:
+  - condition: state
+    entity_id: binary_sensor.[YourEvChargerPluggedInSensor]
+    state: "off"
+actions:
+  - action: button.press
+    metadata: {}
+    data: {}
+    target:
+      entity_id: button.wake_up
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 40
+      milliseconds: 0
+  - repeat:
+      while:
+        - condition: state
+          entity_id: binary_sensor.[YourEvIpAddress]
+          state: "on"
+        - condition: state
+          entity_id: binary_sensor.[YourEvChargerPluggedInSensor]
+          state: "off"
+        - condition: template
+          value_template: "{{ repeat.index <= 15 }}"
+      sequence:
+        - action: button.press
+          metadata: {}
+          data: {}
+          target:
+            entity_id: button.force_data_update
+        - delay:
+            hours: 0
+            minutes: 1
+            seconds: 0
+            milliseconds: 0
 mode: single
 ```
