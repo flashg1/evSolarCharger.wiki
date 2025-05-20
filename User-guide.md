@@ -361,14 +361,14 @@ mode: single
 
 ## Automation cannot be triggered
 
-The Tesla triggers and conditions are slow to update unless car is polled often. Polling too often can drain the car battery. So might have to wait up to 15 minutes for the conditions to refresh and the triggers to work. Please see below for possible work-arounds.
+The Tesla triggers and conditions are slow to update unless car is polled often. Polling too often can drain the car battery. So might have to wait up to 15 minutes for the conditions to refresh and the triggers to work. Please see below for a number of possible work-arounds.
 
-Work-arounds:
+Possible work-arounds:
 
 - Run the automation manually by selecting the automation and then select "Run Actions".
-- Turn polling off, then on.
-- Press the "Wake up" button and wait 30 seconds before plugging in the charger, then plug in the charger and press the "Force data update" button.
+- Plug in the charger and then press the "Wake up" button follow the "Force data update" button.
 - Create a button to manually start the automation.  See below.
+- Install the "Ping" addon to ping the IP address of the car, and then run an [automation]() to wake up and force update HA on first ping response.
 
 Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
 
