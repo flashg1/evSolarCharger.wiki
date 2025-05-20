@@ -401,7 +401,7 @@ mode: single
 
 
 ## Use "Ping" to detect car and trigger automation to get latest status
-Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address of your car.  The first ping response will trigger the following automation to wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.
+Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address (don't use the host name since it can take up to 10 minutes to resolve the host name) of your car.  The first ping response will trigger the following automation to wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.
 ```
 alias: [YourEvName] presence update
 description: "Wake up car and force update HA if charger is plugged in within 15 minutes of first ping response."
