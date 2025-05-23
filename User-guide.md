@@ -426,15 +426,6 @@ actions:
       seconds: 40
       milliseconds: 0
   - repeat:
-      while:
-        - condition: state
-          entity_id: binary_sensor.[YourEvIpAddress]
-          state: "on"
-        - condition: state
-          entity_id: binary_sensor.[YourEvChargerPluggedInSensor]
-          state: "off"
-        - condition: template
-          value_template: "{{ repeat.index <= 15 }}"
       sequence:
         - action: button.press
           metadata: {}
@@ -446,5 +437,13 @@ actions:
             minutes: 1
             seconds: 0
             milliseconds: 0
+      until:
+        - condition: or
+          conditions:
+            - condition: state
+              entity_id: binary_sensor.[YourEvChargerPluggedInSensor]
+              state: "on"
+            - condition: template
+              value_template: "{{ repeat.index >= 15 }}"
 mode: single
 ```
