@@ -31,7 +31,7 @@ If you select "User custom API" as your charge control API, you can program your
 ## API selection
 By selecting a specific API, eg. "Tesla Fleet API", you are telling the blueprint to use Tesla Fleet API entity names. Therefore whatever API entity names you entered will be ignored.
 
-For example, for the "Charger on/off switch" below, the Tesla Fleet API entity name is automatically set to "switch.martyn_charge". You cannot override the entity name unless you select "User custom API".
+For example, for the "Charger on/off switch" below, the Tesla Fleet API entity name is automatically set to "switch.[CarName_]charge". You cannot override the entity name unless you select "User custom API".
 
 ```
 Charger on/off switch
