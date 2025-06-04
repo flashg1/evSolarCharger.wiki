@@ -27,3 +27,21 @@ Use grid electricity by setting the charger minimum current above zero.  Do not 
 ## Plug in your own custom API return codes!
 If you select "User custom API" as your charge control API, you can program your own API return codes for the connect trigger states, connected states and charging states supported by your EV or charger specific API.
 
+
+## API selection
+By selecting a specific API, eg. "Tesla Fleet API", you are telling the blueprint to use Tesla Fleet API entity names. Therefore whatever API entity names you entered will be ignored.
+
+For example, for the "Charger on/off switch" below, the Tesla Fleet API entity name is automatically set to "switch.martyn_charge". You cannot override the entity name unless you select "User custom API".
+
+```
+Charger on/off switch
+Switch to turn charger on or off. Config is automatically defined for the selected API unless it is marked as Not defined.
+
+Tesla Custom: switch.[CarName_]charger
+Tesla Fleet: switch.[CarName_]charge
+Tesla BLE: switch.tesla_ble_[vin]_charger
+OCPP: switch.[ChargerName]_charge_control
+User custom: Not defined
+```
+
+To verify whether the API is working with this Blueprint, I suggest to try first with your Tesla UMC mobile charger.
