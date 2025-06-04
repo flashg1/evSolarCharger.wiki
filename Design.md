@@ -24,7 +24,7 @@ Use grid electricity by setting the charger minimum current above zero.  Do not 
 "Charger minimum current" and "Power offset" can be number helpers or template sensors that can be used to control charger power consumption according to time-of-use tariff, free charging period, etc.
 
 
-## API selection
+## Charge control API selection
 By selecting a specific API, eg. "Tesla Fleet API", you are telling the Blueprint to use Tesla Fleet API entity names. Therefore whatever API entity names you entered will be ignored.
 
 For example, for the "Charger on/off switch" below, the Tesla Fleet API entity name is automatically set to "switch.[CarName_]charge". You cannot override the entity name unless you select "User custom API".
