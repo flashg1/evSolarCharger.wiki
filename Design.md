@@ -43,5 +43,9 @@ User custom: Not defined
 To verify whether the API is working with this Blueprint, I suggest to try first with your Tesla UMC mobile charger.
 
 
+## HA Tessie integration
+HA [Tessie](https://www.home-assistant.io/integrations/tessie) and [Tesla Fleet](https://www.home-assistant.io/integrations/tesla_fleet/) APIs seemed to be using the same entity names.  So if you are using Tessie integration, you should be able to select "Tesla Fleet API" as the charge control API in the Blueprint.  See this [discussion](https://github.com/flashg1/evSolarCharger/discussions/12) for more info.
+
+
 ## Plug in your own custom API return codes!
 If you select "User custom API" as your charge control API, you can program your own API return codes for the connect trigger states, connected states and charging states supported by your EV or charger specific API.
