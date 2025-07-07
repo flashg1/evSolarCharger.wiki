@@ -447,3 +447,5 @@ actions:
               value_template: "{{ repeat.index >= 15 }}"
 mode: single
 ```
+
+Please note that car can sometimes forget the WIFI network, in which case re-enter the WIFI password to join the network so that ping can work again.
